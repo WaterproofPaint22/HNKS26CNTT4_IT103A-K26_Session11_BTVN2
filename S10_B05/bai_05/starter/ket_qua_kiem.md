@@ -1,10 +1,6 @@
 # Phiếu kết quả kiểm
 
-Họ tên: ...
-Lớp: ...
-Trình duyệt và phiên bản (chrome://version hoặc edge://version): ...
-
-| Việc kiểm | Kết quả bạn thấy |
+| Việc kiểm | Kết quả |
 |---|---|
 | `python kiem_tra.py 5` (số mục đạt) | 81/81 mục đạt |
 | Trình kiểm W3C, tệp `index.html` (số lỗi, số cảnh báo) | Không check được |
